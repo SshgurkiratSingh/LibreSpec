@@ -87,7 +87,7 @@ export default async function SamplePage({ params }: { params: { id: string } })
               <Clock className="w-5 h-5 text-blue-400" />
               <h3 className="font-semibold text-white">Timestamp</h3>
             </div>
-            <p className="text-lg">
+            <p suppressHydrationWarning className="text-lg">
               {new Date(
                 String(sample.timestamp).length === 10 
                   ? Number(sample.timestamp) * 1000 

@@ -71,7 +71,7 @@ export default function TelemetryGrid({ data }: { data: ForensicLog[] }) {
                 <span className="px-3 py-1.5 bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded-xl text-sm font-bold flex items-center gap-2 shadow-[0_0_15px_rgba(16,185,129,0.15)]">
                   Conf: {(log.confidence_score * 100).toFixed(1)}%
                 </span>
-                <span className="text-xs text-slate-400 mt-3 flex items-center gap-1.5 bg-slate-950/50 px-2 py-1 rounded-md">
+                <span suppressHydrationWarning className="text-xs text-slate-400 mt-3 flex items-center gap-1.5 bg-slate-950/50 px-2 py-1 rounded-md">
                   <Clock className="w-3 h-3 text-blue-400" />
                   {new Date(
                     String(log.timestamp).length === 10 
